@@ -10,7 +10,7 @@
     "test": "bun test"
   },
   "dependencies": {
-    "elysia": "^1.4.33"
+    "elysia": "^1.4.34"
   },
   "devDependencies": {
     "@types/bun": "^1.5.0",
